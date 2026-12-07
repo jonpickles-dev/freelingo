@@ -140,6 +140,7 @@ class Settings(BaseSettings):
         "en-GB",
         "en-US",
         "es-ES",
+        "es-CO",
         "fi-FI",
         "fr-FR",
         "hr-HR",
