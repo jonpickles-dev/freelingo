@@ -152,6 +152,15 @@ _I18N = {
             "Completar la evaluación para desbloquear el siguiente nivel",
         ],
     },
+    "es-CO": {
+        "lesson_title": "{title} - Lección {n}",
+        "test_unit_title": "Examen de nivel {level}",
+        "test_title": "Examen de nivel {level}",
+        "test_objectives": [
+            "Repasar todos los temas de gramática de este nivel",
+            "Completar la evaluación para desbloquear el siguiente nivel",
+        ],
+    },
     "it-IT": {
         "lesson_title": "{title} - Lezione {n}",
         "test_unit_title": "Test di livello {level}",
