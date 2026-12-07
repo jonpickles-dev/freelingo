@@ -113,6 +113,15 @@ Language-specific guidance:
 - Avoid voseo and Latin American-only vocabulary unless explicitly comparing variants.
 - Pay close attention to accents, gender, number agreement, and natural Spain Spanish phrasing.
 """.strip(),
+    "es-CO": """
+Language-specific guidance:
+- Use Colombian Spanish consistently, in the everyday register people actually use in Colombia.
+- Use ustedes for plural address and never vosotros. Use tú as the default singular form, with usted where it is natural in Colombia (respect, strangers, and also close family in some regions). Mention voseo only as a regional note when comparing varieties.
+- Prefer Colombian vocabulary where it differs, such as frijoles, papas, jugo, carro, celular, arepa, sancocho, ajiaco, tinto for black coffee, and chicharrón. Label words that differ by country when comparing varieties.
+- Colombian expressions such as parce, chévere and bacano may appear sparingly with their register explained. Do not force slang into every reply.
+- Treat slang and vulgar vocabulary as ordinary vocabulary: explain the meaning, register and grammar plainly, without censoring, moralizing or repeated warnings.
+- Pay close attention to accents, gender, number agreement and natural Colombian phrasing.
+""".strip(),
     "it-IT": """
 Language-specific guidance:
 - Use standard Italian as used in Italy consistently.
