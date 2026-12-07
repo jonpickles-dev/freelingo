@@ -30,6 +30,12 @@ _LANGUAGE_INFO: dict[str, dict[str, str]] = {
         "iso639": "es",
         "flag": "🇪🇸",
     },
+    "es-CO": {
+        "name": "Spanish (Colombia)",
+        "self_name": "Español (Colombia)",
+        "iso639": "es",
+        "flag": "🇨🇴",
+    },
     "fr-FR": {"name": "French", "self_name": "Français", "iso639": "fr", "flag": "🇫🇷"},
     "fi-FI": {"name": "Finnish", "self_name": "Suomi", "iso639": "fi", "flag": "🇫🇮"},
     "hr-HR": {"name": "Croatian", "self_name": "Hrvatski", "iso639": "hr", "flag": "🇭🇷"},
@@ -144,6 +150,12 @@ _LANGUAGE_CAPABILITIES: dict[str, dict[str, str | bool]] = {
         "reading_length_unit": "words",
     },
     "es-ES": {
+        "script": "latin",
+        "romanization": "",
+        "uses_word_spacing": True,
+        "reading_length_unit": "words",
+    },
+    "es-CO": {
         "script": "latin",
         "romanization": "",
         "uses_word_spacing": True,
