@@ -40,6 +40,7 @@ export const TARGET_LANGUAGE_CAPABILITIES: Record<
   'en-US': LATIN_LANGUAGE_CAPABILITY,
   'en-GB': LATIN_LANGUAGE_CAPABILITY,
   'es-ES': LATIN_LANGUAGE_CAPABILITY,
+  'es-CO': LATIN_LANGUAGE_CAPABILITY,
   'it-IT': LATIN_LANGUAGE_CAPABILITY,
   'pt-BR': LATIN_LANGUAGE_CAPABILITY,
   'pt-PT': LATIN_LANGUAGE_CAPABILITY,
@@ -108,6 +109,13 @@ export const TARGET_LANGUAGE_CATALOG: TargetLanguage[] = [
     name: 'Español',
     nameEn: 'Spanish',
     flagPath: '/flags/spain.jpg',
+    iso639: 'es',
+  }),
+  withCapabilities({
+    code: 'es-CO',
+    name: 'Español (Colombia)',
+    nameEn: 'Spanish (Colombia)',
+    flagPath: '/flags/colombia.jpg',
     iso639: 'es',
   }),
   withCapabilities({
